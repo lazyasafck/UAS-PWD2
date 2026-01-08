@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    background-color: #bfe8ec;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    height: 120px;
+}
+
+.logo {
+    width: 90px;
+    margin-left: 20px;
+}
+
+.title {
+    text-align: center;
+    width: 100%;
+}
+
+.title h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* MENU */
+.menu {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.menu-box a {
+    display: block;
+    background: crimson;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    text-decoration: none;
+}
+
+/* CONTENT */
+.content {
+    padding: 30px;
+}
+
+form {
+    width: 300px;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+button {
+    background: green;
+    color: white;
+    padding: 8px;
+    border: none;
+    width: 100%;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    background: #bfe8ec;
+    padding-top: 15px;
+}
+
+/* JADWAL KULIAH */
+.judul-jadwal {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.jadwal {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 14px;
+}
+
+.jadwal th, .jadwal td {
+    border: 1px solid #555;
+    padding: 8px;
+}
+
+.jadwal th {
+    background-color: #ddd;
+}
+
+/* WARNA HARI */
+.senin {
+    background-color: #ffd6d6;
+}
+
+.selasa {
+    background-color: #d6ffd6;
+}
+
+.rabu {
+    background-color: #d6d9ff;
+}
+
+.kamis {
+    background-color: #fff2b3;
+}
+
+.istirahat {
+    background-color: #eee;
+    font-weight: bold;
+}
